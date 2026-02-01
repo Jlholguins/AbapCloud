@@ -1,0 +1,4 @@
+@EndUserText.label: 'Vista web CDS'
+define service ZCDS_SD_LIBROS {
+  expose zcds_b_libros;
+}

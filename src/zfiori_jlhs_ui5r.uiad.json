@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Fiori JLHS",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Libros"
+  },
+  "ui5AppDetails": {
+    "appId": "fiorilibros"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_990E3C9D56E72BC65E854F874BBDE98F4E81E8BE_TM",
+    "semanticObject": "ZFIORI_JLHS",
+    "action": "View",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_990E3C9D56E72BC65E854F874BBDE98F4E81E8BE_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Libros"
+      }
+    }
+  ]
+}

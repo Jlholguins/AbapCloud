@@ -1,0 +1,60 @@
+@Metadata.layer: #CORE
+@UI.headerInfo: {
+    typeName: 'Libro',
+    typeNamePlural: 'Libros',
+    typeImageUrl: '',
+    imageUrl: 'Url',
+    title: {
+        type: #STANDARD,
+        label: '',
+        iconUrl: '',
+        criticality: '',
+        criticalityRepresentation: #WITHOUT_ICON,
+        value: '',
+        valueQualifier: '',
+        targetElement: '',
+        url: ''
+    },
+    description: {
+        type: #STANDARD,
+        label: '',
+        iconUrl: '',
+        criticality: '',
+        criticalityRepresentation: #WITHOUT_ICON,
+        value: '',
+        valueQualifier: '',
+        targetElement: '',
+        url: ''
+    }
+}
+@Search.searchable: true
+annotate view zcds_b_libros with
+{
+
+  @UI.facet: [{
+        id: 'DetallesLibros', label: 'Detalles del Libro',type: #COLLECTION, position: 10 }, { id: 'Id_Libro',parentId: 'DetallesLibro', type: #FIELDGROUP_REFERENCE, targetQualifier: 'DetallesLibro'
+         },
+         { id: 'Cliente', label: 'Cliente' , type: #LINEITEM_REFERENCE, targetElement: '_Cliente', position: 20 } ]
+
+
+
+  @UI:{ lineItem: [{ position: 10, importance: #HIGH    }],
+      selectionField: [{ position: 10  }] }
+  Titulo;
+  @Search: {
+  defaultSearchElement: true,
+  ranking: #MEDIUM,
+  fuzzinessThreshold: 0.8 }
+  @UI.lineItem: [{ position: 20, importance: #MEDIUM   }]
+  Editorial;
+  @UI:{ lineItem: [{ position: 10, importance: #HIGH    }],
+        selectionField: [{ position: 30  }] }
+  @Consumption.valueHelpDefinition: [{
+      entity: {
+          name: 'zcds_b_categoria',
+          element: ' Marca '
+      }
+  }]
+  BiCateg;
+
+}
